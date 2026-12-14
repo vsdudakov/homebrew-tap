@@ -8,7 +8,7 @@ class Kleene < Formula
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/vsdudakov/kleene/releases/download/v1.0.2/kleene-v1.0.2-aarch64-apple-darwin.tar.gz"
-    sha256 "c02719a095d32900a0e8d0ec0d6abec99963cd10b10eb3de0b4df0e70869aa17"
+    sha256 "0dafb38a46e8a438421668e459bd182a70068e5aa387e9f1dd2f26ff3d68eeba"
   end
 
   on_linux do
