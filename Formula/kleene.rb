@@ -1,26 +1,26 @@
-# Written by kleene's release workflow for v1.0.31: do not edit by hand.
+# Written by kleene's release workflow for v1.0.32: do not edit by hand.
 class Kleene < Formula
   desc "Coding agent in your terminal that also uses your browser"
   homepage "https://vsdudakov.github.io/kleene/"
-  version "1.0.31"
+  version "1.0.32"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/vsdudakov/kleene/releases/download/v1.0.31/kleene-v1.0.31-aarch64-apple-darwin.tar.gz"
-    sha256 "52ba39bb11a07d5b4dfc9f881590756afd7d46c8cb955f251ab615b69a73fee2"
+    url "https://github.com/vsdudakov/kleene/releases/download/v1.0.32/kleene-v1.0.32-aarch64-apple-darwin.tar.gz"
+    sha256 "81a6345386c4f87030e09e2746c2bf2380c5fb34adfa788ae2618c405def4bd0"
   end
 
   on_linux do
     # (The voice's sound: the program links ALSA's library, which a Linux without sound may not have.)
     depends_on "alsa-lib"
     on_intel do
-      url "https://github.com/vsdudakov/kleene/releases/download/v1.0.31/kleene-v1.0.31-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "71fda2e5499bd0934f5294c2d338c1ae2448aa4b7014803603dc398a0cf220e4"
+      url "https://github.com/vsdudakov/kleene/releases/download/v1.0.32/kleene-v1.0.32-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "aeee3b56236e416add251cad92dcbdbae96962a1ca6fbc4e4af34e555f3033c1"
     end
     on_arm do
-      url "https://github.com/vsdudakov/kleene/releases/download/v1.0.31/kleene-v1.0.31-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8f37d141a79a16e1ab5cad5653af0587d388547a7821c72bc03091729b650fc0"
+      url "https://github.com/vsdudakov/kleene/releases/download/v1.0.32/kleene-v1.0.32-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b9edbb79975e1aa7e8a32825308febc2e55101685fe2c098553cbb668e4439c5"
     end
   end
 
